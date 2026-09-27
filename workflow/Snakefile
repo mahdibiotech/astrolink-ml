@@ -1,0 +1,17 @@
+configfile: "config/config.yaml"
+
+rule all:
+    input:
+        "results/tables/model_metrics.tsv",
+        "results/tables/pair_predictions.tsv",
+        "results/tables/condition_summary.tsv",
+        "results/tables/network_edges.tsv"
+
+rule demo:
+    output:
+        "results/tables/model_metrics.tsv",
+        "results/tables/pair_predictions.tsv",
+        "results/tables/condition_summary.tsv",
+        "results/tables/network_edges.tsv"
+    shell:
+        "python scripts/run_demo.py"

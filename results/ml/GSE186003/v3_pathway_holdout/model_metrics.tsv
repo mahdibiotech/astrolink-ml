@@ -1,0 +1,3 @@
+model	balanced_accuracy	macro_f1	n_train	n_test	train_ages	test_age	n_features
+logistic_regression	0.8066651816651816	0.7323276693308193	1914	456	P2+P12	P22	6
+random_forest	0.8297693297693298	0.7668520553654355	1914	456	P2+P12	P22	6

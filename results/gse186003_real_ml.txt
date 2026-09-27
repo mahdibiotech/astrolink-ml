@@ -1,0 +1,85 @@
+======================================================================
+AstroLink-ML — real metabolic-state classification
+======================================================================
+
+Cells: 2370
+Features: 7
+
+Classes:
+cell_class
+GABAergic_lineage    1025
+Astrocyte             707
+GLUergic_lineage      638
+Name: count, dtype: int64
+
+Samples:
+orig.ident  p12_1  p12_2   p2  p22
+age                               
+P12           849    512    0    0
+P2              0      0  553    0
+P22             0      0    0  456
+
+Validation design
+-----------------
+Train cells: 1914
+Test cells : 456
+
+Training ages:
+age
+P12    1361
+P2      553
+Name: count, dtype: int64
+
+Test ages:
+age
+P22    456
+Name: count, dtype: int64
+
+======================================================================
+logistic_regression
+======================================================================
+
+Balanced accuracy: 0.7834
+Macro F1: 0.7368
+
+Classification report:
+                   precision    recall  f1-score   support
+
+        Astrocyte     0.9737    1.0000    0.9867       111
+GABAergic_lineage     0.8995    0.6557    0.7585       273
+ GLUergic_lineage     0.3497    0.6944    0.4651        72
+
+         accuracy                         0.7456       456
+        macro avg     0.7409    0.7834    0.7368       456
+     weighted avg     0.8307    0.7456    0.7677       456
+
+
+======================================================================
+random_forest
+======================================================================
+
+Balanced accuracy: 0.8420
+Macro F1: 0.8195
+
+Classification report:
+                   precision    recall  f1-score   support
+
+        Astrocyte     0.9737    1.0000    0.9867       111
+GABAergic_lineage     0.9190    0.8315    0.8731       273
+ GLUergic_lineage     0.5263    0.6944    0.5988        72
+
+         accuracy                         0.8509       456
+        macro avg     0.8063    0.8420    0.8195       456
+     weighted avg     0.8703    0.8509    0.8574       456
+
+
+======================================================================
+Final metrics
+======================================================================
+              model  balanced_accuracy  macro_f1  train_n  test_n train_ages test_age
+logistic_regression           0.783374  0.736753     1914     456     P2,P12      P22
+      random_forest           0.841982  0.819515     1914     456     P2,P12      P22
+
+Results written to:
+results/tables/GSE186003/ml
+results/figures/GSE186003/ml

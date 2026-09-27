@@ -1,0 +1,4 @@
+	pred_Astrocyte	pred_GABAergic_lineage	pred_GLUergic_lineage
+true_Astrocyte	109	1	1
+true_GABAergic_lineage	6	184	83
+true_GLUergic_lineage	1	11	60

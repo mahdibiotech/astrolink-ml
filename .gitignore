@@ -1,0 +1,73 @@
+# Raw / processed biological data
+data/raw/
+data/processed/
+
+# R objects
+*.rds
+*.RData
+*.rda
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Conda / environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# R objects / workspace
+*.rds
+*.RData
+*.rda
+.Rhistory
+.Rproj.user/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large/generated models
+results/models/
+
+# Large intermediate / regenerable analysis artifacts
+results/tables/GSE186003/pathway_gene_matched_control_neighbors.tsv
+results/tables/pair_predictions.tsv
+
+# Large matched-null intermediate architectures
+results/null/GSE186003/v3_matched_pathway_architectures/matched_pathway_assignments.tsv.gz
+results/null/GSE186003/v3_matched_pathway_architectures/matched_pathway_architectures.tsv.gz
+
+# Local README backup
+README_old.md
+
+# Deprecated arbitrary cell-pair analyses
+results/gse186003_pairwise_features.txt
+results/gse186003_pairwise_v2.txt
+results/tables/GSE186003/pairs/
+results/tables/GSE186003/pairs_v2/pairwise_compatibility_v2_summary.tsv

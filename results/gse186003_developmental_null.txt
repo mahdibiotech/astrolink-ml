@@ -1,0 +1,12 @@
+Observed matched-age statistic: 0.14518743492888542
+
+Null-model result:
+
+ observed_matched  null_mean  difference  null_sd  standardized_effect  null_q025  null_median  null_q975  empirical_p_upper  empirical_p_two_sided  n_permutations
+         0.145187   0.143337     0.00185 0.004426             0.418004    0.13497     0.143459   0.151193            0.34083               0.668166            2000
+
+CAUTION:
+This is an exploratory developmental-state
+permutation analysis.
+It is not a biological-replicate-level
+significance test.

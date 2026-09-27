@@ -1,0 +1,18 @@
+{
+  "features": [
+    "glycolysis_UCell",
+    "tca_cycle_UCell",
+    "oxidative_phosphorylation_UCell",
+    "glutamate_glutamine_metabolism_UCell",
+    "lactate_metabolism_UCell",
+    "monocarboxylate_transport_UCell"
+  ],
+  "target": "cell_class",
+  "train_ages": [
+    "P2",
+    "P12"
+  ],
+  "test_age": "P22",
+  "random_state": 42,
+  "scientific_scope": "Developmental holdout classification of transcriptomic metabolic states. Not external biological validation and not evidence of metabolic flux or physical cell-cell interaction."
+}

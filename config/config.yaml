@@ -1,0 +1,30 @@
+project:
+  seed: 42
+
+data:
+  mode: demo
+  input_h5ad: data/raw/dataset.h5ad
+  cell_type_col: cell_type
+  condition_col: condition
+  sample_col: sample_id
+  neuron_labels: [Neuron, Neurons, Excitatory neuron, Inhibitory neuron, Neuroblast]
+  astrocyte_labels: [Astrocyte, Astrocytes]
+
+qc:
+  min_genes: 200
+  min_cells: 3
+  max_pct_mito: 20
+  target_sum: 10000
+  n_hvg: 2000
+  n_pcs: 30
+  n_neighbors: 15
+
+pairing:
+  max_neurons_per_condition: 250
+  max_astrocytes_per_condition: 250
+  max_pairs_per_condition: 12000
+
+ml:
+  test_size: 0.25
+  cv_folds: 5
+  random_state: 42

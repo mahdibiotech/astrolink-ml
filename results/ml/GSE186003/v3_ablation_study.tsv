@@ -1,0 +1,9 @@
+feature_set	model	n_features	balanced_accuracy	macro_f1
+full_6_pathways	logistic_regression	6	0.8066651816651816	0.7323276693308193
+full_6_pathways	random_forest	6	0.8297693297693298	0.7668520553654355
+without_glutamate_glutamine	logistic_regression	5	0.605952105952106	0.5498847506920906
+without_glutamate_glutamine	random_forest	5	0.6857640607640607	0.6299063253582791
+glutamate_glutamine_only	logistic_regression	1	0.6325281325281326	0.5866341093357357
+glutamate_glutamine_only	random_forest	1	0.6499686499686499	0.5823412013496914
+without_glutamate_glutamine_and_glycolysis	logistic_regression	4	0.4497656997656998	0.37283025460724684
+without_glutamate_glutamine_and_glycolysis	random_forest	4	0.5615299365299365	0.5101102558768462

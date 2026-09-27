@@ -1,0 +1,13 @@
+gate	sample_id	condition	n_cells	median_nFeature_RNA	median_nCount_RNA	median_percent_mt
+astro_lenient	104	CNO	159	756	1395	7.97101449275362
+astro_lenient	105	CNO	59	845	1802	8.45959595959596
+astro_lenient	106	Saccharin	75	695	1295	8.50111856823266
+astro_lenient	107	Saccharin	112	708	1264	8.55698274800702
+astro_balanced	104	CNO	105	756	1421	7.97101449275362
+astro_balanced	105	CNO	39	1116	1975	7.94223826714801
+astro_balanced	106	Saccharin	47	678	1363	8.81863560732113
+astro_balanced	107	Saccharin	75	718	1363	9.23509849066257
+astro_strict	104	CNO	47	660	1361	8.69915424889247
+astro_strict	105	CNO	23	845	1944	8.07113543091655
+astro_strict	106	Saccharin	27	744	1512	8.50111856823266
+astro_strict	107	Saccharin	33	745	1470	10.9006928406467

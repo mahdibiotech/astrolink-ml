@@ -1,0 +1,74 @@
+Loading AstroLink subset...
+Object: 22354 genes x 2370 cells
+
+Checking metabolic signatures...
+
+glycolysis 
+  Present: Hk1, Hk2, Pfkm, Pkm, Ldha, Ldhb 
+glucose_transport 
+  Present: Slc2a1, Slc2a3 
+lactate_transport 
+  Present: Slc16a1, Slc16a3, Slc16a7 
+astro_glutamate_uptake 
+  Present: Slc1a2, Slc1a3 
+glutamine_synthesis 
+  Present: Glul 
+neuronal_glutamine_use 
+  Present: Gls 
+tca_cycle 
+  Present: Cs, Idh3a, Ogdh, Sdha 
+Warning message:
+The `slot` argument of `GetAssayData()` is deprecated as of SeuratObject 5.0.0.
+ℹ Please use the `layer` argument instead.
+ℹ The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+
+Mean metabolic scores:
+
+  age        cell_class glycolysis_score glucose_transport_score
+1  P2         Astrocyte       0.37306678             0.061633794
+2 P12         Astrocyte       0.25596060             0.099502488
+3 P22         Astrocyte       0.45098062             0.215308406
+4  P2 GABAergic_lineage      -0.03470807            -0.041915676
+5 P12 GABAergic_lineage      -0.17985173            -0.031378559
+6 P22 GABAergic_lineage      -0.14293550            -0.034968083
+7  P2  GLUergic_lineage       0.07021460            -0.030681123
+8 P12  GLUergic_lineage      -0.12470462            -0.031753931
+9 P22  GLUergic_lineage       0.05767574            -0.000229034
+  lactate_transport_score astro_glutamate_uptake_score
+1           -0.0155827671                    1.2245418
+2            0.0373706786                    2.3005214
+3            0.0147068901                    2.4699843
+4           -0.0147785999                   -1.0500294
+5           -0.0076592277                   -0.3384442
+6           -0.0124281859                   -0.9497554
+7            0.0007620301                   -1.2944186
+8           -0.0130800638                   -0.4751144
+9           -0.0155408677                   -0.9457130
+  glutamine_synthesis_score neuronal_glutamine_use_score tca_cycle_score
+1                 1.4025509                  -0.13853380      0.08269469
+2                 1.8092750                   0.06259748      0.09075199
+3                 2.5689454                  -0.18767729      0.13439519
+4                -0.7827330                  -0.07936113     -0.11638663
+5                -0.4969681                   0.07385678     -0.07894540
+6                -0.5762271                  -0.04185274     -0.11976641
+7                -1.0355803                   0.05086194     -0.13511422
+8                -0.6009887                   0.16135322     -0.03878208
+9                -0.5762677                  -0.14058424     -0.12319807
+  astro_support_score neuronal_energy_score
+1           2.6887265           0.317227680
+2           4.2092989           0.409310066
+3           5.2542381           0.397698515
+4          -1.8746781          -0.230455837
+5          -0.8667908          -0.184940344
+6          -1.5609506          -0.304554643
+7          -2.3606801          -0.014037672
+8          -1.1078570          -0.002133482
+9          -1.5222097          -0.206106574
+
+Files generated:
+- cell_metabolic_scores.tsv
+- metabolic_scores_by_age_cellclass.tsv
+- astrolink_subset_scored.rds
+
+Pathway scoring completed successfully.

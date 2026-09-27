@@ -1,0 +1,19 @@
+Loading GSE186003...
+Original object: 22354 genes x 19526 cells
+AstroLink subset: 22354 genes x 2370 cells
+
+Cell counts:
+     
+      Astrocyte GABAergic_lineage GLUergic_lineage
+  P2         47               172              334
+  P12       549               580              232
+  P22       111               273               72
+
+Original sample IDs:
+     
+      p12_1 p12_2  p2 p22
+  P2      0     0 553   0
+  P12   849   512   0   0
+  P22     0     0   0 456
+
+Saved successfully.

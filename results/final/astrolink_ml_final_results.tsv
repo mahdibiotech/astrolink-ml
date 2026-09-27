@@ -1,0 +1,29 @@
+section	metric	value	interpretation
+Phase 1 - pathway representation	RF balanced accuracy P2+P12 -> P22	0.8298	Pathway representation generalizes across developmental age.
+Phase 1 - pathway representation	LR balanced accuracy P2+P12 -> P22	0.8067	Linear model also retains substantial cross-age discrimination.
+Phase 1 - pathway representation	Strongest RF permutation feature	glutamate_glutamine_metabolism	Predictively important but not causal.
+Phase 1 - ablation	RF full 6 pathways	BA=0.8298	Full metabolic representation.
+Phase 1 - ablation	RF without glutamate-glutamine	BA=0.6858	Large predictive reduction after removal.
+Phase 1 - ablation	RF glutamate-glutamine only	BA=0.6500	Single pathway is informative but insufficient.
+Phase 1 - matched null	Matched pathway null empirical p	0.0796	Observed pathway representation outperformed most matched nulls but remained within the 95% null range.
+Phase 1 - matched null	Observed RF balanced accuracy	0.8298	Compared with detection/expression-matched random pathway architectures.
+Phase 1 - matched null	Null median balanced accuracy	0.7535	Typical matched random pathway architecture.
+Phase 1 - matched gene null	Mechanistic-gene empirical p	0.5423	Eleven selected metabolic genes were not unusually predictive versus matched random genes.
+Phase 2 - lineage discrimination	RF P2 holdout pathway BA	0.9931	Astrocytic and neuronal-lineage states are strongly separable.
+Phase 2 - lineage discrimination	RF P12 holdout pathway BA	0.9529	Strong cross-age state discrimination.
+Phase 2 - lineage discrimination	RF P22 holdout pathway BA	0.9794	Strong cross-age state discrimination.
+Phase 3 - complementarity	Highest descriptive state	P12 GLUergic lineage	Relative complementarity index = 0.9652.
+Phase 3 - complementarity	Second descriptive state	P12 GABAergic lineage	Relative complementarity index = 0.8802.
+Phase 3 - complementarity	Lowest descriptive state	P22 GLUergic lineage	Relative complementarity index = 0.3331.
+Phase 3 - developmental null	Matched-age complementarity null p	0.6682	No convincing global matched-age enrichment relative to the developmental null model.
+Phase 4 - external perturbation	glutamate_glutamine_metabolism	-2.95%	lower in CNO; direction consistent across all gates = True
+Phase 4 - external perturbation	glycolysis	3.44%	higher in CNO; direction consistent across all gates = True
+Phase 4 - external perturbation	lactate_metabolism	13.41%	higher in CNO; direction consistent across all gates = True
+Phase 4 - external perturbation	monocarboxylate_transport	-6.70%	lower in CNO; direction consistent across all gates = True
+Phase 4 - external perturbation	oxidative_phosphorylation	7.20%	higher in CNO; direction consistent across all gates = True
+Phase 4 - external perturbation	tca_cycle	3.31%	higher in CNO; direction consistent across all gates = False
+Limitations	GSE186003 biological replication	limited	P2 and P22 contain only one orig.ident each; developmental differences are descriptive.
+Limitations	Cell-cell pairing	not observed	Dissociated scRNA-seq does not provide physical astrocyte-neuron pairs.
+Limitations	Metabolic flux	not measured	Transcriptomic pathway scores are not direct measurements of metabolic flux.
+Limitations	GSE154208 sample size	2 CNO vs 2 control mice	External perturbation analysis is exploratory and sample-level.
+Limitations	GSE154208 neuronal validation	insufficient	Too few high-confidence neuronal cells for a defensible astro-neuronal perturbation analysis.

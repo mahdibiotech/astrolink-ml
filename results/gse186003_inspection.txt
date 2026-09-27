@@ -1,0 +1,218 @@
+
+========================================
+ AstroLink-ML — GSE186003 inspection
+========================================
+
+[1] Loading Seurat object...
+Object loaded successfully.
+
+[2] Object class
+[1] "Seurat"
+attr(,"package")
+[1] "SeuratObject"
+
+[3] Dimensions
+Genes/features : 22354
+Cells          : 19526
+
+[4] Assays
+[1] "RNA"        "integrated"
+
+Default assay:
+[1] "RNA"
+
+[5] Reductions
+[1] "pca"      "umap"     "ref.pca"  "ref.umap"
+
+[6] Metadata dimensions
+Rows    : 19526
+Columns : 11
+
+[7] Metadata column names
+ [1] "orig.ident"          "nCount_RNA"          "nFeature_RNA"
+ [4] "percent.mt"          "S.Score"             "G2M.Score"
+ [7] "Phase"               "CC.Difference"       "seurat_clusters"
+[10] "Simplified_clusters" "Full_clusters"
+
+[8] First metadata rows
+                            orig.ident nCount_RNA nFeature_RNA percent.mt
+P12_NxCLB1_AAACCCAAGGTTCAGG      p12_1      11934         4026   3.382682
+P12_NxCLB1_AAACCCACAACTCGAT      p12_1       8736         3429   1.052262
+P12_NxCLB1_AAACCCACAGCAGTTT      p12_1      13091         4358   1.617567
+P12_NxCLB1_AAACCCACATGCGTGC      p12_1      14499         4522   1.970443
+P12_NxCLB1_AAACCCATCGGCTGAC      p12_1      15903         4746   1.937388
+P12_NxCLB1_AAACGAAAGGATTCCT      p12_1      11524         3947   2.080925
+                               S.Score G2M.Score Phase CC.Difference
+P12_NxCLB1_AAACCCAAGGTTCAGG -0.3975117 -2.133523    G1     1.7360110
+P12_NxCLB1_AAACCCACAACTCGAT -0.4326304 -1.883610    G1     1.4509798
+P12_NxCLB1_AAACCCACAGCAGTTT -0.9287332 -2.306818    G1     1.3780850
+P12_NxCLB1_AAACCCACATGCGTGC -0.9944851 -1.963899    G1     0.9694135
+P12_NxCLB1_AAACCCATCGGCTGAC -0.9383805 -3.500437    G1     2.5620565
+P12_NxCLB1_AAACGAAAGGATTCCT -0.8488338 -2.517788    G1     1.6689547
+                            seurat_clusters Simplified_clusters
+P12_NxCLB1_AAACCCAAGGTTCAGG               8           P12_aNSCs
+P12_NxCLB1_AAACCCACAACTCGAT               0           P12_qNSCs
+P12_NxCLB1_AAACCCACAGCAGTTT               2           P12_qNSCs
+P12_NxCLB1_AAACCCACATGCGTGC               1           P12_qNSCs
+P12_NxCLB1_AAACCCATCGGCTGAC               4 P12_Ependymal cells
+P12_NxCLB1_AAACGAAAGGATTCCT               4 P12_Ependymal cells
+                                  Full_clusters
+P12_NxCLB1_AAACCCAAGGTTCAGG           P12_aNSC2
+P12_NxCLB1_AAACCCACAACTCGAT           P12_qNSC1
+P12_NxCLB1_AAACCCACAGCAGTTT           P12_qNSC2
+P12_NxCLB1_AAACCCACATGCGTGC           P12_qNSC3
+P12_NxCLB1_AAACCCATCGGCTGAC P12_Ependymal cells
+P12_NxCLB1_AAACGAAAGGATTCCT P12_Ependymal cells
+
+[9] Active identities
+P12_NxCLB1_AAACCCAAGGTTCAGG P12_NxCLB1_AAACCCACAACTCGAT
+                  P12_aNSCs                   P12_qNSCs
+P12_NxCLB1_AAACCCACAGCAGTTT P12_NxCLB1_AAACCCACATGCGTGC
+                  P12_qNSCs                   P12_qNSCs
+P12_NxCLB1_AAACCCATCGGCTGAC P12_NxCLB1_AAACGAAAGGATTCCT
+        P12_Ependymal cells         P12_Ependymal cells
+25 Levels: P12_aNSCs P12_qNSCs P12_Ependymal cells P12_TAPs ... P22_Microglia
+
+Identity counts:
+
+                  P12_aNSCs                   P12_qNSCs
+                       1514                        6354
+        P12_Ependymal cells                    P12_TAPs
+                        667                        1960
+             P12_Astrocytes             P12_Neuroblasts
+                        549                          66
+                 P12_Oligos P12_Endothelial/Mural cells
+                        123                          47
+              P12_Microglia              P2_Neuroblasts
+                         18                        1711
+                   P2_aNSCs                   P2_Oligos
+                        449                         169
+                    P2_TAPs                    P2_qNSCs
+                        990                         600
+              P2_Astrocytes          P2_Ependymal cells
+                         47                          41
+                 P22_Oligos                    P22_TAPs
+                        387                         967
+            P22_Neuroblasts                   P22_aNSCs
+                       1359                         683
+                  P22_qNSCs P22_Endothelial/Mural cells
+                        602                          17
+             P22_Astrocytes         P22_Ependymal cells
+                        111                          20
+              P22_Microglia
+                         75
+
+[10] Unique values for candidate metadata columns
+[1] "seurat_clusters"     "Simplified_clusters" "Full_clusters"
+[4] "orig.ident"
+
+----------------------------------------
+COLUMN: seurat_clusters
+values
+   0    1   10   11   12   13   14   15   16   17    2    3    4    5    6    7
+4269 2719  657  481  371  301  227  122   88   41 2014 1793 1293 1159 1118 1042
+   8    9
+ 967  864
+
+----------------------------------------
+COLUMN: Simplified_clusters
+values
+                  P12_aNSCs              P12_Astrocytes
+                       1514                         549
+P12_Endothelial/Mural cells         P12_Ependymal cells
+                         47                         667
+              P12_Microglia             P12_Neuroblasts
+                         18                          66
+                 P12_Oligos                   P12_qNSCs
+                        123                        6354
+                   P12_TAPs                    P2_aNSCs
+                       1960                         449
+              P2_Astrocytes          P2_Ependymal cells
+                         47                          41
+             P2_Neuroblasts                   P2_Oligos
+                       1711                         169
+                   P2_qNSCs                     P2_TAPs
+                        600                         990
+                  P22_aNSCs              P22_Astrocytes
+                        683                         111
+P22_Endothelial/Mural cells         P22_Ependymal cells
+                         17                          20
+              P22_Microglia             P22_Neuroblasts
+                         75                        1359
+                 P22_Oligos                   P22_qNSCs
+                        387                         602
+                   P22_TAPs
+                        967
+
+----------------------------------------
+COLUMN: Full_clusters
+values
+                  P12_aNSC1                   P12_aNSC2
+                        428                         395
+                  P12_aNSC3                   P12_aNSC4
+                        566                         125
+             P12_Astrocytes P12_Endothelial/Mural cells
+                        549                          47
+        P12_Ependymal cells       P12_GABAergic lineage
+                        667                         580
+       P12_GLUergic lineage               P12_Microglia
+                        232                          18
+            P12_Neuroblasts                  P12_Oligos
+                         66                         123
+                  P12_qNSC1                   P12_qNSC2
+                       3269                        1284
+                  P12_qNSC3                    P12_TAPs
+                       1801                        1148
+                   P2_aNSC1                    P2_aNSC2
+                         70                         147
+                   P2_aNSC3                    P2_aNSC4
+                        221                           2
+              P2_Astrocytes          P2_Ependymal cells
+                         47                          42
+       P2_GABAergic lineage         P2_GLUergic lineage
+                        172                         334
+             P2_Neuroblasts                   P2_Oligos
+                       1718                         169
+                   P2_qNSC1                    P2_qNSC2
+                          3                         203
+                   P2_qNSC3                     P2_TAPs
+                        394                         485
+                  P22_aNSC1                   P22_aNSC2
+                         29                         155
+                  P22_aNSC3                   P22_aNSC4
+                        417                          65
+             P22_Astrocytes P22_Endothelial/Mural cells
+                        111                          17
+        P22_Ependymal cells       P22_GABAergic lineage
+                         22                         273
+       P22_GLUergic lineage               P22_Microglia
+                         72                          75
+            P22_Neuroblasts                  P22_Oligos
+                       1373                         387
+                  P22_qNSC1                   P22_qNSC2
+                        218                         263
+                  P22_qNSC3                    P22_TAPs
+                        118                         626
+
+----------------------------------------
+COLUMN: orig.ident
+values
+p12_1 p12_2    p2   p22
+ 6930  4368  4007  4221
+
+[11] Feature-name examples
+ [1] "Xkr4"          "Gm19938"       "Gm37381"       "Rp1"
+ [5] "Sox17"         "Gm37323"       "Mrpl15"        "Lypla1"
+ [9] "Tcea1"         "Rgs20"         "Gm16041"       "Atp6v1h"
+[13] "Oprk1"         "Rb1cc1"        "4732440D04Rik" "St18"
+[17] "Pcmtd1"        "Gm26901"       "Sntg1"         "Rrs1"
+[21] "Adhfe1"        "2610203C22Rik" "Vxn"           "Mybl1"
+[25] "Vcpip1"        "1700034P13Rik" "Sgk3"          "Mcmdc2"
+[29] "Snhg6"         "Tcf24"
+
+[12] Object size in memory
+2.5 Gb
+
+========================================
+ Inspection completed
+========================================
