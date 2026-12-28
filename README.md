@@ -39,6 +39,20 @@ Can pathway-aware representations of single-cell transcriptomes:
 
 ![AstroLink-ML scientific summary](results/final/astrolink_ml_scientific_summary.png)
 
+### Selected analysis outputs
+
+**Metabolic pathway patterns**
+
+![Pathway heatmap](results/figures/GSE186003/v3_ucell_pathway_heatmap.png)
+
+**Glutamate–glutamine state complementarity**
+
+![Glutamate–glutamine complementarity](results/figures/GSE186003/glutamate_glutamine_complementarity.png)
+
+**Model evaluation**
+
+![Model metrics](results/figures/model_metrics.png)
+
 The project contains two complementary analyses.
 
 ### GSE186003
