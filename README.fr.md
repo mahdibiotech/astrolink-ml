@@ -21,6 +21,24 @@ Le projet étudie si des représentations transcriptomiques fondées sur les voi
 - caractériser la complémentarité des états glutamate–glutamine ;
 - détecter des changements reproductibles après activation expérimentale des astrocytes.
 
+### Exemples de résultats visuels
+
+**Résumé scientifique**
+
+![Résumé scientifique AstroLink-ML](results/final/astrolink_ml_scientific_summary.png)
+
+**Profils des voies métaboliques**
+
+![Heatmap des voies métaboliques](results/figures/GSE186003/v3_ucell_pathway_heatmap.png)
+
+**Complémentarité glutamate–glutamine**
+
+![Complémentarité glutamate–glutamine](results/figures/GSE186003/glutamate_glutamine_complementarity.png)
+
+**Évaluation des modèles**
+
+![Métriques des modèles](results/figures/model_metrics.png)
+
 ## Jeux de données
 
 ### GSE186003
