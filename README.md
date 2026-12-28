@@ -4,6 +4,10 @@
 
 **Pathway-aware inference of astrocytic and neuronal metabolic states from single-cell transcriptomics**
 
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Scanpy](https://img.shields.io/badge/Scanpy-single--cell-2C728E)](https://scanpy.readthedocs.io/) [![scikit--learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/) [![GEO](https://img.shields.io/badge/Data-GEO-4B8BBE)](https://www.ncbi.nlm.nih.gov/geo/)
+
+**Project focus:** pathway-level feature engineering, cross-developmental ML robustness, matched null models and exploratory perturbation validation.
+
 AstroLink-ML is a reproducible computational framework designed to explore metabolic state structure in astrocytes and neuronal-lineage cells from single-cell RNA-seq data.
 
 The project was developed as a technical demonstration inspired by questions around astrocyte-neuron metabolic communication.
@@ -74,6 +78,21 @@ Experimental design:
 This dataset is used as an exploratory independent perturbation validation of astrocytic metabolic states.
 
 ---
+
+## Workflow architecture
+
+```mermaid
+flowchart TD
+  A[Public scRNA-seq datasets<br/>GSE186003 · GSE154208] --> B[QC and cell selection]
+  B --> C[Metabolic pathway scores<br/>MSigDB / UCell]
+  C --> D[Pathway and gene-level features]
+  D --> E[Machine learning<br/>Logistic Regression · Random Forest]
+  E --> F[Cross-age validation]
+  E --> G[Feature ablation and matched nulls]
+  F --> H[Glutamate–glutamine state analysis]
+  G --> H
+  H --> I[Independent perturbation dataset]
+```
 
 # Workflow
 
