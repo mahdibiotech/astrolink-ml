@@ -1,3 +1,5 @@
+[🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md)
+
 # AstroLink-ML
 
 **Pathway-aware inference of astrocytic and neuronal metabolic states from single-cell transcriptomics**
